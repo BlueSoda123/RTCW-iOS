@@ -48,6 +48,7 @@ jobs:
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             ENABLE_BITCODE=NO \
+            OTHER_LDFLAGS='$(inherited) -Wl,-needed_framework,GLKit' \
             IPHONEOS_DEPLOYMENT_TARGET=13.0 \
             CONFIGURATION_BUILD_DIR="$PWD/build" \
             build
