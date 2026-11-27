@@ -1,3 +1,4 @@
+
 //
 //  sys_ios.m
 //  Quake3-iOS
@@ -36,6 +37,8 @@ void Sys_Error(const char *error, ...) {
     errorString = [[NSString alloc] initWithFormat:[NSString stringWithCString:error encoding:NSUTF8StringEncoding]
                                           arguments:ap];
     va_end(ap);
+
+    NSLog(@"RTCW FATAL ERROR: %@", errorString);
 
     Sys_UnloadGame();
     
