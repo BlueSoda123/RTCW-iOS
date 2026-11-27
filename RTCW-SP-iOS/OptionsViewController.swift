@@ -21,10 +21,10 @@ class OptionsViewController: UIViewController {
         super.viewDidLoad()
                 
         #if os(iOS)
-        tiltAimingSwitch.isOn = defaults.integer(forKey: "tiltAiming") == 1
+        tiltAimingSwitch?.isOn = defaults.integer(forKey: "tiltAiming") == 1
         #endif
 
-        playerNameField.text = defaults.string(forKey: "playerName")
+        playerNameField?.text = defaults.string(forKey: "playerName")
         // Do any additional setup after loading the view.
     }
 
